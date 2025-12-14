@@ -14,3 +14,10 @@ A minesweeper clone created with C++ and SDL2 tools. A custom engine that suppor
 One thing done differant is the case that the bombs spawn when the game is started\
 and not when the user first picks a square. This makes the user prone to losing on\
 the first pick.
+
+## How to Play
+If you want to take a gander at the game and mess around with the files you can clone\
+the repository and run build_run.bat in the root of the project. This will compile\
+the game into an executable in the 'Debug' folder inside 'build' where you can then\
+run it. Most settings for the game will be in Globals.hpp if you want to modify to\
+your liking.

@@ -1,4 +1,4 @@
-# Minesweeper
+# Minesweeper (Clone)
 A minesweeper clone created with C++ and SDL2 tools. A custom engine that supports:
 - Image objects
 - Text objects

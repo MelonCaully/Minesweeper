@@ -21,3 +21,7 @@ the repository and run build_run.bat in the root of the project. This will compi
 the game into an executable in the 'Debug' folder inside 'build' where you can then\
 run it. Most settings for the game will be in Globals.hpp if you want to modify to\
 your liking.
+
+You will have to have the SDL2 package integrated into the project. I used\
+vcpkg to manage my packages/libraries, you can use a differant method you will\
+have to modify the CMakeLists.txt file to understand where your SDL2 libraries are.
